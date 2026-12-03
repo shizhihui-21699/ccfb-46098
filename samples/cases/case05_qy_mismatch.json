@@ -1,0 +1,15 @@
+{
+  "caseId": "BA20260105005",
+  "hospitalCode": "H3301003",
+  "gender": 1,
+  "age": 34,
+  "lengthOfStay": 6,
+  "totalCost": 15000.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "I63.901",
+  "principalDiagnosisName": "脑梗死",
+  "otherDiagnoses": [],
+  "principalProcedureCode": "47.01001",
+  "principalProcedureName": "腹腔镜阑尾切除术",
+  "otherProcedures": []
+}

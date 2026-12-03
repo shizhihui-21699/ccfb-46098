@@ -1,0 +1,20 @@
+{
+  "caseId": "BA20260108008",
+  "hospitalCode": "H3301003",
+  "gender": 1,
+  "age": 49,
+  "lengthOfStay": 52,
+  "totalCost": 90000.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "S22.001",
+  "principalDiagnosisName": "肋骨骨折",
+  "otherDiagnoses": [
+    { "code": "S72.101", "name": "股骨干骨折" },
+    { "code": "S52.501", "name": "桡骨下端骨折" }
+  ],
+  "principalProcedureCode": "79.35001",
+  "principalProcedureName": "股骨骨折开放复位内固定术",
+  "otherProcedures": [
+    { "code": "79.32001", "name": "桡骨骨折开放复位内固定术" }
+  ]
+}

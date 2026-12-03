@@ -1,0 +1,19 @@
+{
+  "caseId": "BA20260103003",
+  "hospitalCode": "H3301002",
+  "gender": 2,
+  "age": 45,
+  "lengthOfStay": 4,
+  "totalCost": 180000.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "K80.000",
+  "principalDiagnosisName": "胆囊结石伴急性胆囊炎",
+  "otherDiagnoses": [
+    { "code": "E11.900", "name": "2型糖尿病" }
+  ],
+  "principalProcedureCode": "51.23001",
+  "principalProcedureName": "腹腔镜胆囊切除术",
+  "otherProcedures": [
+    { "code": "87.53001", "name": "术中胆道造影" }
+  ]
+}

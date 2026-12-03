@@ -1,0 +1,18 @@
+{
+  "caseId": "BA20260106006",
+  "hospitalCode": "H3301001",
+  "gender": 1,
+  "age": 81,
+  "lengthOfStay": 12,
+  "totalCost": 26000.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "J18.900",
+  "principalDiagnosisName": "肺炎",
+  "otherDiagnoses": [
+    { "code": "I50.900", "name": "心力衰竭" },
+    { "code": "J44.900", "name": "慢性阻塞性肺疾病" }
+  ],
+  "principalProcedureCode": "",
+  "principalProcedureName": "",
+  "otherProcedures": []
+}

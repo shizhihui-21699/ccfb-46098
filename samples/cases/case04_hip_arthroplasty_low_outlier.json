@@ -1,0 +1,17 @@
+{
+  "caseId": "BA20260104004",
+  "hospitalCode": "H3301002",
+  "gender": 2,
+  "age": 72,
+  "lengthOfStay": 5,
+  "totalCost": 15000.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "M16.900",
+  "principalDiagnosisName": "髋关节骨关节炎",
+  "otherDiagnoses": [
+    { "code": "I10.900", "name": "高血压病" }
+  ],
+  "principalProcedureCode": "81.51001",
+  "principalProcedureName": "全髋关节置换术",
+  "otherProcedures": []
+}

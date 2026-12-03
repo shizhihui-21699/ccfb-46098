@@ -1,0 +1,17 @@
+{
+  "caseId": "BA20260107007",
+  "hospitalCode": "H3301002",
+  "gender": 2,
+  "age": 63,
+  "lengthOfStay": 7,
+  "totalCost": 7500.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "E11.900",
+  "principalDiagnosisName": "2型糖尿病",
+  "otherDiagnoses": [
+    { "code": "N18.500", "name": "慢性肾脏病5期" }
+  ],
+  "principalProcedureCode": "",
+  "principalProcedureName": "",
+  "otherProcedures": []
+}

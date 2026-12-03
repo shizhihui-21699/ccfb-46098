@@ -1,0 +1,20 @@
+{
+  "caseId": "BA20260101001",
+  "hospitalCode": "H3301001",
+  "gender": 1,
+  "age": 67,
+  "lengthOfStay": 11,
+  "totalCost": 11800.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "I63.901",
+  "principalDiagnosisName": "急性脑梗死",
+  "otherDiagnoses": [
+    { "code": "I50.900", "name": "心力衰竭" },
+    { "code": "I10.000", "name": "高血压病" },
+    { "code": "I69.900", "name": "脑梗死后遗症" },
+    { "code": "Z54.800", "name": "中风恢复期" }
+  ],
+  "principalProcedureCode": "",
+  "principalProcedureName": "",
+  "otherProcedures": []
+}

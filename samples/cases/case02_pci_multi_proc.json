@@ -1,0 +1,20 @@
+{
+  "caseId": "BA20260102002",
+  "hospitalCode": "H3301001",
+  "gender": 1,
+  "age": 58,
+  "lengthOfStay": 6,
+  "totalCost": 48000.00,
+  "dischargeStatus": "1",
+  "principalDiagnosisCode": "I21.901",
+  "principalDiagnosisName": "急性ST段抬高型心肌梗死",
+  "otherDiagnoses": [
+    { "code": "I10.900", "name": "高血压病" },
+    { "code": "E11.900", "name": "2型糖尿病" }
+  ],
+  "principalProcedureCode": "88.56001",
+  "principalProcedureName": "冠状动脉造影",
+  "otherProcedures": [
+    { "code": "36.06001", "name": "经皮冠状动脉支架置入术" }
+  ]
+}

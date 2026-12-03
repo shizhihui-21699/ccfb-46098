@@ -16,3 +16,10 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Java / DRG grouper build output
+build/
+*.class
+.idea/
+*.iml
+.vscode/
