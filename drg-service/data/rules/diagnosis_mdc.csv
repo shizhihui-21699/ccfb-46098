@@ -1,0 +1,24 @@
+# 诊断 -> MDC 主要诊断大类映射表（简化自国家 CHS-DRG《MDC入口诊断表》）
+# 列：ICD10前缀,MDC,类目名称
+# 匹配规则：最长前缀优先；前缀长度相同时按表中顺序
+I21,MDCF,急性心肌梗死
+I20,MDCF,心绞痛
+I50,MDCF,心力衰竭
+I60,MDCF,蛛网膜下腔出血
+I61,MDCF,脑内出血
+I63,MDCF,脑梗死
+I10,MDCF,高血压病
+K35,MDCG,急性阑尾炎
+K40,MDCG,腹股沟疝
+K80,MDCG,胆石症
+K81,MDCG,胆囊炎
+K36,MDCG,其他阑尾疾病
+J18,MDCJ,肺炎
+J44,MDCJ,慢性阻塞性肺疾病
+J45,MDCJ,哮喘
+J96,MDCJ,呼吸衰竭
+E11,MDCK,2型糖尿病
+E10,MDCK,1型糖尿病
+N18,MDCL,慢性肾脏病
+N20,MDCL,尿路结石
+C34,MDCJ,支气管和肺恶性肿瘤

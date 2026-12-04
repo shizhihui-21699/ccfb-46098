@@ -1,0 +1,34 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+// 住院病例 DRG 分组服务：仅使用 JDK 自带能力，无外部依赖，便于医保内网部署
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+application {
+    mainClass = 'com.yibao.drg.server.DrgServer'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+        showStandardStreams = true
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // 仅测试期需要 JUnit；主程序运行期零依赖
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    // Gradle 9 要求测试运行类路径显式包含 JUnit Platform Launcher
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}

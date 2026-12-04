@@ -1,0 +1,22 @@
+# 内科 ADRG 入组规则：MDC + 主要诊断前缀 -> 内科 ADRG
+# 列：MDC,ADRG,ICD10前缀,名称
+MDCF,EX1,I21,急性心肌梗死
+MDCF,EX1,I20,心绞痛
+MDCF,EX2,I63,脑梗死
+MDCF,EX2,I60,蛛网膜下腔出血
+MDCF,EX2,I61,脑内出血
+MDCF,EX3,I50,心力衰竭
+MDCF,EX3,I10,高血压病
+MDCG,GZ1,K35,急性阑尾炎(保守治疗)
+MDCG,GZ1,K80,胆石症
+MDCG,GZ1,K81,胆囊炎
+MDCG,GZ1,K40,腹股沟疝(保守治疗)
+MDCJ,JX1,J18,肺炎
+MDCJ,JX2,J44,慢性阻塞性肺疾病
+MDCJ,JX2,J45,哮喘
+MDCJ,JX3,J96,呼吸衰竭
+MDCJ,JX3,C34,肺恶性肿瘤内科治疗
+MDCK,KZ1,E11,2型糖尿病
+MDCK,KZ1,E10,1型糖尿病
+MDCL,LZ1,N18,慢性肾脏病
+MDCL,LZ1,N20,尿路结石(保守治疗)

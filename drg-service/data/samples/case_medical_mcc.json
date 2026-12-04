@@ -1,0 +1,13 @@
+{
+  "caseId": "HOSP-2026-0001",
+  "age": 72,
+  "gender": "M",
+  "lengthOfStay": 9,
+  "totalCost": 36000,
+  "diagnoses": [
+    {"code": "I21.900", "name": "急性心肌梗死", "diagnosisNo": 1, "side": "PRINCIPAL"},
+    {"code": "I50.900", "name": "心力衰竭", "diagnosisNo": 2, "side": "SECONDARY"},
+    {"code": "N17.900", "name": "急性肾衰竭", "diagnosisNo": 3, "side": "SECONDARY"}
+  ],
+  "operations": []
+}

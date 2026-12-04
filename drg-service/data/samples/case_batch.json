@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "caseId": "HOSP-2026-0002",
+      "age": 58,
+      "gender": "F",
+      "lengthOfStay": 6,
+      "totalCost": 23500,
+      "diagnoses": [
+        {"code": "K81.900", "name": "急性胆囊炎", "diagnosisNo": 1, "side": "PRINCIPAL"},
+        {"code": "D64.900", "name": "贫血", "diagnosisNo": 2, "side": "SECONDARY"}
+      ],
+      "operations": [
+        {"code": "51.2300x001", "name": "腹腔镜下胆囊切除术", "operationNo": 1, "resourceWeight": 100, "side": "PRINCIPAL"}
+      ]
+    },
+    {
+      "caseId": "HOSP-2026-0003",
+      "age": 41,
+      "gender": "F",
+      "lengthOfStay": 2,
+      "totalCost": 2000,
+      "diagnoses": [
+        {"code": "J18.900", "name": "肺炎", "diagnosisNo": 1, "side": "PRINCIPAL"}
+      ],
+      "operations": []
+    }
+  ]
+}
